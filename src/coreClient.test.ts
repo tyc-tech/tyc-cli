@@ -2,8 +2,8 @@ import { afterEach, describe, expect, it, vi } from "vitest";
 import { callCoreTool, verifyCoreAuthEndpoint } from "./coreClient.js";
 
 const cfg = {
-  url: "https://ai-mcp-pre.tianyancha.com/mcp",
-  coreUrl: "https://ai-mcp-pre.tianyancha.com/v1/core/tools/call",
+  url: "https://mcp.tianyancha.com/mcp",
+  coreUrl: "https://mcp.tianyancha.com/v1/core/tools/call",
   headers: { Authorization: "Bearer token" },
 };
 
@@ -20,7 +20,7 @@ describe("verifyCoreAuthEndpoint", () => {
 
     expect(fetchMock).toHaveBeenCalledTimes(1);
     expect(fetchMock.mock.calls[0][0]).toBe(
-      "https://ai-mcp-pre.tianyancha.com/v1/core/auth/ready",
+      "https://mcp.tianyancha.com/v1/core/auth/ready",
     );
     expect(fetchMock.mock.calls[0][1]).toMatchObject({
       method: "GET",

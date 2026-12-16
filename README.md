@@ -5,7 +5,7 @@
 [![npm version](https://img.shields.io/npm/v/tyc-cli.svg)](https://www.npmjs.com/package/tyc-cli)
 [![npm download](https://img.shields.io/npm/dm/tyc-cli.svg)](https://www.npmjs.com/package/tyc-cli)
 [![MIT License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-[![Node ≥ 18](https://img.shields.io/badge/node-%E2%89%A518-brightgreen.svg)](#-环境准备)
+[![Node ≥ 18](https://img.shields.io/badge/node-%E2%89%A518-brightgreen.svg)](#1-环境准备)
 
 ---
 
@@ -57,8 +57,7 @@ npm install && npm run build && npm link
 # 连接官方 MCP（默认）：浏览器 OAuth 登录
 tyc login
 
-# 连接预发 / 本地 / 自建 MCP
-tyc login --url "https://ai-mcp-pre.tianyancha.com/mcp"
+# 连接本地 / 自建 MCP
 tyc login --url "http://localhost:8080/mcp" --issuer "http://localhost:8080/oauth"
 
 # 非阻塞 OAuth：打印授权 URL 和 6 位验证码；网页授权后恢复登录
