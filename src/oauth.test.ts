@@ -15,10 +15,6 @@ afterEach(() => {
 
 describe("knownOAuthDefaultsForMcpURL", () => {
   it("keeps the resource aligned with the configured MCP endpoint path", () => {
-    expect(knownOAuthDefaultsForMcpURL("https://ai-mcp-pre.tianyancha.com/v1")).toMatchObject({
-      issuer: "https://ai-pre.tianyancha.com/oauth",
-      resource: "https://ai-mcp-pre.tianyancha.com/v1",
-    });
     expect(knownOAuthDefaultsForMcpURL("https://mcp.tianyancha.com/v1")).toMatchObject({
       issuer: "https://ai.tianyancha.com/oauth",
       resource: "https://mcp.tianyancha.com/v1",
@@ -35,8 +31,8 @@ describe("buildCliCallbackRedirectUri", () => {
     expect(buildCliCallbackRedirectUri("https://ai.tianyancha.com/oauth")).toBe(
       "https://ai.tianyancha.com/oauth/cli/callback",
     );
-    expect(buildCliCallbackRedirectUri("https://ai-pre.tianyancha.com/oauth/")).toBe(
-      "https://ai-pre.tianyancha.com/oauth/cli/callback",
+    expect(buildCliCallbackRedirectUri("https://ai.tianyancha.com/oauth/")).toBe(
+      "https://ai.tianyancha.com/oauth/cli/callback",
     );
   });
 });
